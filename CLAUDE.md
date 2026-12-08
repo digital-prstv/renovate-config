@@ -71,7 +71,8 @@ renovate-config-validator --strict default.json
   including repositories that have no matching file. Say in the pull request
   which consumers a change affects.
 - The prlog update uses the `release`, `bot-check` and `pcu-app` CircleCI
-  contexts (`update_prlog.yml`). Never print or log their credentials.
+  contexts (`update_prlog.yml`), and the trusted verify job uses `bot-check`.
+  Never print or log their credentials.
 - Conventional Commits, subject under 50 characters, `git commit -s`, GPG-signed.
   Commits made with Claude Code carry the `Generated-by` and `Claude-Session`
   trailers described in the shared rules. Never write the literal CI-skip token
@@ -82,8 +83,9 @@ renovate-config-validator --strict default.json
 ## CI/CD
 
 CircleCI. A pull request runs `validate-config` in `config.yml`, which checks
-`default.json` in the pinned Renovate image. `update_prlog.yml` runs on the
+`default.json` in the pinned Renovate image, and commit-signature verification
+(it reads `pcu.toml` from `main`). The toolkit version is pinned in `config.yml`
+and `update_prlog.yml` and bumped by Renovate. `update_prlog.yml` runs on the
 GitHub "pull request merged" event configured in the CircleCI project settings
 and refreshes `PRLOG.md` with the `toolkit/update_prlog` job from
-`digital-prstv/circleci-toolkit`, whose version is pinned in that file and
-bumped by Renovate. There is no release workflow.
+`digital-prstv/circleci-toolkit`. There is no release workflow.

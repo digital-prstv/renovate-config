@@ -56,6 +56,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - deps: update dependency toolkit to v4.4.3(pr [#55])
 - deps: update cimg/node docker tag to v25.6.1(pr [#54])
 - deps: update cimg/node docker tag to v25.8.1(pr [#60])
+- deps: update dependency toolkit to v8.1.1(pr [#91])
 
 [#15]: https://github.com/digital-prstv/renovate-config/pull/15
 [#16]: https://github.com/digital-prstv/renovate-config/pull/16
@@ -98,3 +99,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#57]: https://github.com/digital-prstv/renovate-config/pull/57
 [#58]: https://github.com/digital-prstv/renovate-config/pull/58
 [#60]: https://github.com/digital-prstv/renovate-config/pull/60
+[#91]: https://github.com/digital-prstv/renovate-config/pull/91

@@ -36,6 +36,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 🔧 chore(config)-update test tools group name in package configuration(pr [#53])
 - 🔧 chore(config)-add group name for pinned containers(pr [#56])
 - 🔧 chore(config)-add opentelemetry package group(pr [#57])
+- ci-fail verify job on external contributors(pr [#97])
 
 ### Fixed
 
@@ -104,3 +105,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#91]: https://github.com/digital-prstv/renovate-config/pull/91
 [#92]: https://github.com/digital-prstv/renovate-config/pull/92
 [#93]: https://github.com/digital-prstv/renovate-config/pull/93
+[#97]: https://github.com/digital-prstv/renovate-config/pull/97

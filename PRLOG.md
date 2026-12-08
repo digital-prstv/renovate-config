@@ -49,6 +49,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - docs-add readme(pr #94)
 - ci-add verify-signatures policy(pr [#95])
 - ci-fail verify job on external contributors(pr [#97])
+- chore-repair missing prlog entries(pr [#98])
 
 ### Fixed
 
@@ -165,3 +166,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#92]: https://github.com/digital-prstv/renovate-config/pull/92
 [#93]: https://github.com/digital-prstv/renovate-config/pull/93
 [#97]: https://github.com/digital-prstv/renovate-config/pull/97
+[#98]: https://github.com/digital-prstv/renovate-config/pull/98

@@ -16,6 +16,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - ✨ enable pinning of digests in config(pr [#41])
 - ✨ enable Docker digest tracking for ci-rust(pr [#43])
 - group rand packages(pr [#58])
+- group rand and wasm-bindgen packages(pr [#59])
+- group git2 packages(pr [#64])
+- enable lockFileMaintenance for transitive security fixes(pr [#74])
+- add osvVulnerabilityAlerts and vulnerabilityAlerts(pr [#76])
 
 ### Changed
 
@@ -36,6 +40,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 🔧 chore(config)-update test tools group name in package configuration(pr [#53])
 - 🔧 chore(config)-add group name for pinned containers(pr [#56])
 - 🔧 chore(config)-add opentelemetry package group(pr [#57])
+- 👷 ci(circleci)-remove unused orb configuration(pr [#67])
+- chore-run lockFileMaintenance weekly on Tuesday(pr [#75])
+- chore-remove redundant toolkit/label job(pr [#81])
+- chore-automerge lockfile maintenance(pr #83)
+- docs-add CLAUDE.md agent guidance(pr [#89])
+- ci-verify commit signatures on pull requests(pr [#90])
+- docs-add readme(pr #94)
+- ci-add verify-signatures policy(pr [#95])
 - ci-fail verify job on external contributors(pr [#97])
 
 ### Fixed
@@ -57,6 +69,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - deps: update dependency toolkit to v4.4.3(pr [#55])
 - deps: update cimg/node docker tag to v25.6.1(pr [#54])
 - deps: update cimg/node docker tag to v25.8.1(pr [#60])
+- deps: update dependency toolkit to v6(pr [#63])
+- deps: update cimg/node docker tag to v25.9.0(pr [#65])
+- deps: update cimg/node docker tag to v26(pr [#66])
+- track orbs in @orb.yml source manifests(pr [#68])
+- deps: update cimg/node docker tag to v26.3.1(pr [#69])
+- deps: update cimg/node docker tag to v26.4.0(pr [#71])
+- deps: update dependency toolkit to v6.4.2(pr [#70])
+- deps: update dependency toolkit to v6.5.0(pr [#72])
+- add sdk specifically to group(pr [#73])
+- validate config with the official renovate image(pr [#78])
+- track gen-circleci-orb pins in shared config(pr [#77])
+- deps: update dependency toolkit to v6.6.2(pr [#79])
+- deps: update ghcr.io/renovatebot/renovate docker tag to v43.279.0(pr [#80])
+- correct versioning for circleci-cli's pin(pr [#82])
+- deps: update ghcr.io/renovatebot/renovate docker tag to v44(pr [#86])
+- deps: update dependency toolkit to v8(pr [#85])
+- deps: update dependency toolkit to v8.1.0(pr [#87])
+- deps: update ghcr.io/renovatebot/renovate docker tag to v44.259.0(pr [#88])
+- readme linefeed(pr #96)
 - deps: update dependency toolkit to v8.1.1(pr [#91])
 - deps: update ghcr.io/renovatebot/renovate docker tag to v44.264.1(pr [#92])
 - deps: update ghcr.io/renovatebot/renovate docker tag to v45(pr [#93])
@@ -101,7 +132,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#56]: https://github.com/digital-prstv/renovate-config/pull/56
 [#57]: https://github.com/digital-prstv/renovate-config/pull/57
 [#58]: https://github.com/digital-prstv/renovate-config/pull/58
+[#59]: https://github.com/digital-prstv/renovate-config/pull/59
 [#60]: https://github.com/digital-prstv/renovate-config/pull/60
+[#63]: https://github.com/digital-prstv/renovate-config/pull/63
+[#64]: https://github.com/digital-prstv/renovate-config/pull/64
+[#65]: https://github.com/digital-prstv/renovate-config/pull/65
+[#67]: https://github.com/digital-prstv/renovate-config/pull/67
+[#66]: https://github.com/digital-prstv/renovate-config/pull/66
+[#68]: https://github.com/digital-prstv/renovate-config/pull/68
+[#69]: https://github.com/digital-prstv/renovate-config/pull/69
+[#71]: https://github.com/digital-prstv/renovate-config/pull/71
+[#70]: https://github.com/digital-prstv/renovate-config/pull/70
+[#72]: https://github.com/digital-prstv/renovate-config/pull/72
+[#73]: https://github.com/digital-prstv/renovate-config/pull/73
+[#74]: https://github.com/digital-prstv/renovate-config/pull/74
+[#75]: https://github.com/digital-prstv/renovate-config/pull/75
+[#76]: https://github.com/digital-prstv/renovate-config/pull/76
+[#78]: https://github.com/digital-prstv/renovate-config/pull/78
+[#77]: https://github.com/digital-prstv/renovate-config/pull/77
+[#79]: https://github.com/digital-prstv/renovate-config/pull/79
+[#81]: https://github.com/digital-prstv/renovate-config/pull/81
+[#80]: https://github.com/digital-prstv/renovate-config/pull/80
+[#82]: https://github.com/digital-prstv/renovate-config/pull/82
+[#86]: https://github.com/digital-prstv/renovate-config/pull/86
+[#85]: https://github.com/digital-prstv/renovate-config/pull/85
+[#87]: https://github.com/digital-prstv/renovate-config/pull/87
+[#88]: https://github.com/digital-prstv/renovate-config/pull/88
+[#89]: https://github.com/digital-prstv/renovate-config/pull/89
+[#90]: https://github.com/digital-prstv/renovate-config/pull/90
+[#95]: https://github.com/digital-prstv/renovate-config/pull/95
 [#91]: https://github.com/digital-prstv/renovate-config/pull/91
 [#92]: https://github.com/digital-prstv/renovate-config/pull/92
 [#93]: https://github.com/digital-prstv/renovate-config/pull/93

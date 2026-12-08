@@ -1,0 +1,24 @@
+version: 2.1
+
+parameters:
+  wpsr_version:
+    type: string
+    default: ""
+    description: "Override wpsr crate version (empty = nextsv auto-detect)"
+  workspace_version:
+    type: string
+    default: ""
+    description: "Override workspace v* version (empty = nextsv auto-detect)"
+
+orbs:
+  toolkit: jerus-org/circleci-toolkit@8.1.1
+
+workflows:
+  release:
+    jobs:
+      - toolkit/release_prlog:
+          requires: [release-wpsr]
+          context:
+            - release
+            - bot-check
+            - pcu-app

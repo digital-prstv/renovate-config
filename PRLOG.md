@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - group git2 packages(pr [#64])
 - enable lockFileMaintenance for transitive security fixes(pr [#74])
 - add osvVulnerabilityAlerts and vulnerabilityAlerts(pr [#76])
+- add release ci process(pr #99)
 
 ### Changed
 

@@ -12,7 +12,7 @@ executors:
   # image's node, ageing the validator silently instead of failing.
   renovate:
     docker:
-      - image: ghcr.io/renovatebot/renovate:45.22.0
+      - image: ghcr.io/renovatebot/renovate:45.24.2
 
 jobs:
   validate-config:

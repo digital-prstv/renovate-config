@@ -1,10 +1,10 @@
 version: 2.1
 
+# Manually triggered pipeline (configured in CircleCI project settings under
+# "Triggers"). Creates the v* GitHub release (which triggers orb-tools/publish
+# in test-deploy.yml) and updates PRLOG.md.
+
 parameters:
-  wpsr_version:
-    type: string
-    default: ""
-    description: "Override wpsr crate version (empty = nextsv auto-detect)"
   workspace_version:
     type: string
     default: ""
@@ -16,8 +16,17 @@ orbs:
 workflows:
   release:
     jobs:
+      - toolkit/calculate_versions:
+          name: calculate-versions
+          crates: ""
+          workspace_version_override: << pipeline.parameters.workspace_version >>
+
+      - approve-release:
+          type: approval
+          requires: [calculate-versions]
+
       - toolkit/release_prlog:
-          requires: [release-wpsr]
+          requires: [approve-release]
           context:
             - release
             - bot-check

@@ -96,6 +96,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - release ci toolkit reference(pr #100)
 - release ci from toolkit(pr #101)
 - release ci from toolkit moved(pr #103)
+- deps: update ghcr.io/renovatebot/renovate docker tag to v45.24.2(pr [#104])
 
 [#15]: https://github.com/digital-prstv/renovate-config/pull/15
 [#16]: https://github.com/digital-prstv/renovate-config/pull/16
@@ -171,3 +172,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#93]: https://github.com/digital-prstv/renovate-config/pull/93
 [#97]: https://github.com/digital-prstv/renovate-config/pull/97
 [#98]: https://github.com/digital-prstv/renovate-config/pull/98
+[#104]: https://github.com/digital-prstv/renovate-config/pull/104
